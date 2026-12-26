@@ -1,0 +1,132 @@
+{
+  "categories": [
+    {
+      "id": "talking-head",
+      "title": "Talking Head Editing",
+      "description": "Medical education, engaging storytelling, and visual explanations."
+    },
+    {
+      "id": "before-after",
+      "title": "Before & After",
+      "description": "Clinical transformations and compelling dental case presentations."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Pediatric Maxillary Expansion",
+      "category": "talking-head",
+      "priority": 10,
+      "thumbnail": "assets/thumbnails/pediatric-maxillary-expansion.webp",
+      "youtube": "https://youtube.com/shorts/aAsIuMMtgEw",
+      "description": "A short-form educational dental reel explaining pediatric maxillary expansion and its relationship to facial growth, sleep, and breathing.\n\nTransformed doctor-led talking-head footage into engaging educational content through creative editing, animated Arabic captions, motion graphics, and supporting medical visuals.\n\nIntegrated explanatory B-roll and AI-assisted visual elements to enhance storytelling and communicate complex dental concepts clearly.\n\nDelivered in a polished 9:16 format optimized for social media.",
+      "overlay": "clear-center"
+    },
+    {
+      "title": "Delayed Teething in Children",
+      "category": "talking-head",
+      "priority": 20,
+      "thumbnail": "assets/thumbnails/delayed-teething-in-children.webp",
+      "youtube": "https://youtube.com/shorts/W3CT0NdR_zA",
+      "description": "Created a before-and-after editing showcase for a dental talking-head video about delayed teething in children.\n\nTransformed the original footage with creative reframing, animated Arabic captions, kinetic typography, and custom medical visuals.\n\nBuilt a motion-designed timeline to illustrate teething ages while coordinating visual pacing and transitions with the speaker’s message.\n\nIncluded both the original-vs-edited comparison and a full-screen final edit to demonstrate the transformation.",
+      "overlay": "clear-center"
+    },
+    {
+      "title": "Dental talking head editing",
+      "category": "talking-head",
+      "priority": 30,
+      "thumbnail": "assets/thumbnails/dental-talking-head-editing.webp",
+      "youtube": "https://youtube.com/shorts/-qz073z091k",
+      "description": "Re-edited a dental talking-head video about early signs of oral health problems. A side-by-side comparison shows how the new edit changes the way viewers follow the dentist’s explanation.\n\nReframed the speaker and paired animated Arabic captions with a checklist of five signs. Each item has its own icon, so viewers can scan the list while keeping the dentist in view.\n\nTimed the graphics to the speaker’s delivery and arranged the comparison for a vertical 9:16 screen.",
+      "overlay": "clear-center",
+      "coverCredits": true,
+      "topic": "Early signs of oral health problems"
+    },
+    {
+      "title": "Dental talking head editing",
+      "category": "talking-head",
+      "priority": 40,
+      "thumbnail": "assets/thumbnails/dental-fillings-edit.webp",
+      "youtube": "https://youtube.com/shorts/b3VeYGSdBsI",
+      "description": "In this short educational video, a dentist explains what dental fillings are and how they help restore damaged teeth.\n\nTransformed doctor-led talking-head footage into engaging educational content through creative editing, animated Arabic captions, motion graphics, and supporting medical visuals.\n\nIntegrated explanatory B-roll and AI-assisted visual elements to enhance storytelling and communicate complex dental concepts clearly.\n\nDelivered in a polished 9:16 format optimized for social media.",
+      "overlay": "clear-center",
+      "coverCredits": true,
+      "topic": "Dental fillings"
+    },
+    {
+      "title": "Dental talking head editing",
+      "category": "talking-head",
+      "priority": 50,
+      "thumbnail": "assets/thumbnails/dental-talking-head-05.webp",
+      "youtube": "https://youtube.com/shorts/NXXFM8DwGR4",
+      "description": "In this short video, a dentist speaks directly to patients who feel nervous about dental visits, reassuring them that they don’t need to fear seeing a dentist.\n\nTransformed doctor-led talking-head footage into engaging educational content through creative editing, animated Arabic captions, motion graphics, and supporting medical visuals.\n\nIntegrated explanatory B-roll and AI-assisted visual elements to enhance storytelling and communicate complex dental concepts clearly.\n\nDelivered in a polished 9:16 format optimized for social media.",
+      "overlay": "clear-center",
+      "coverCredits": true,
+      "topic": "Editing comparison with B-roll"
+    },
+    {
+      "title": "Dental talking head editing",
+      "category": "talking-head",
+      "priority": 60,
+      "thumbnail": "assets/thumbnails/dental-talking-head-06.webp",
+      "youtube": "https://youtube.com/shorts/s4UKP8llkds",
+      "description": "In this short video, a dentist explains when veneers can be placed without removing any enamel and when the teeth need to be prepared first.\n\nTransformed doctor-led talking-head footage into engaging educational content through creative editing, animated Arabic captions, motion graphics, and supporting medical visuals.\n\nIntegrated explanatory B-roll and AI-assisted visual elements to enhance storytelling and communicate complex dental concepts clearly.\n\nDelivered in a polished 9:16 format optimized for social media.",
+      "overlay": "clear-center",
+      "coverCredits": true,
+      "topic": "No-prep veneers and tooth preparation"
+    },
+    {
+      "title": "Clear Aligner Case",
+      "category": "before-after",
+      "priority": 10,
+      "thumbnail": "assets/thumbnails/clear-aligner-case.webp",
+      "youtube": "https://youtube.com/shorts/NEid4A7DTyY",
+      "description": "Produced a cinematic Before & After video from original photographs of a real clear-aligner dental case.\n\nBuilt a case-specific storyboard covering the initial dental condition, digital assessment, aligner fabrication, and the final smile transformation.\n\nCreated AI-assisted visual sequences to illustrate the treatment journey, then shaped the full narrative through purposeful pacing, transitions, color grading, music, and sound design.\n\nReal case imagery anchors the Before & After; AI-generated treatment scenes are illustrative.",
+      "overlay": "clear-center"
+    },
+    {
+      "title": "From Vision to Smile",
+      "category": "before-after",
+      "priority": 20,
+      "thumbnail": "assets/thumbnails/from-vision-to-smile.webp",
+      "youtube": "https://youtube.com/shorts/zhLDyxJnGtw",
+      "description": "Created a cinematic Before & After video based on a real dental veneer case, using authentic clinical photographs as the foundation.\n\nDeveloped a case-specific storyboard, generated AI-assisted visuals illustrating treatment stages, and transformed them into animated cinematic sequences.\n\nCrafted the entire video with intentional pacing, dynamic transitions, color grading, music, and sound design to create a cohesive visual narrative and build toward a powerful final smile reveal.\n\nThe treatment case and results are real; AI-generated scenes visualize the treatment journey.",
+      "overlay": "clear-center"
+    },
+    {
+      "title": "The Journey to a New Smile",
+      "category": "before-after",
+      "priority": 30,
+      "thumbnail": "assets/thumbnails/journey-to-a-new-smile.webp",
+      "youtube": "https://youtube.com/shorts/HZXfzUNFj04",
+      "description": "Edited a 38-second Before & After film tracing a real orthodontic case from the initial crowding to the patient’s final smile.\n\nBuilt the story around the clinical photographs, using scenes of the examination, X-rays, and braces to connect the two stages of treatment.\n\nPaced the final reveal around a close-up comparison on a tablet, giving viewers a clear look at how the teeth had shifted before returning to the patient’s smile.",
+      "overlay": "clear-center"
+    },
+    {
+      "title": "Dental Implant Case",
+      "category": "before-after",
+      "priority": 40,
+      "thumbnail": "assets/thumbnails/dental-implant-case.webp",
+      "youtube": "https://youtube.com/shorts/falzQIjlaSM",
+      "description": "Edited a 31-second Before & After video exploring a dental implant case and the support behind the final smile.\n\nUsed a blue, X-ray-style illustration to show the implants in both jaws. The frontal view lets viewers see how the implants are distributed across each arch in a single frame.\n\nPaired that view with the smile comparison to connect what happens beneath the gums with the change viewers can see.",
+      "overlay": "clear-center"
+    },
+    {
+      "title": "Veneers in Focus",
+      "category": "before-after",
+      "priority": 50,
+      "thumbnail": "assets/thumbnails/veneers-in-focus.webp",
+      "youtube": "https://youtube.com/shorts/AQIkHAWaal0",
+      "description": "Edited a 42-second Before & After video for a dental veneer case, pairing the clinical comparison with a close-up portrait of the finished smile.\n\nKept the eyes, lips, and teeth in the same frame so viewers can see how the veneers look within the patient’s expression. The close framing also makes the shape and spacing of the front teeth easy to compare on a phone.",
+      "overlay": "clear-center"
+    },
+    {
+      "title": "A Smile in Three-Quarter View",
+      "category": "before-after",
+      "priority": 60,
+      "thumbnail": "assets/thumbnails/three-quarter-smile.webp",
+      "youtube": "https://youtube.com/shorts/pTC5t3quZqQ",
+      "description": "Edited a 36-second Before & After video for a dental veneer case. A three-quarter portrait shows the finished smile from an angle often seen in conversation.\n\nThe close framing follows the curve of the smile from the front teeth to the side, keeping the patient’s expression in view throughout the shot.",
+      "overlay": "clear-center"
+    }
+  ]
+}
